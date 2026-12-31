@@ -1071,3 +1071,125 @@ footer{
   }
 }
 
+
+/* === Design batch 1 (2026-12-31): contrast, comparison tables, heading scale === */
+
+/* Callouts keep dark text even when placed inside a dark hero (fee calculator note) */
+.article-callout{
+  color:var(--text);
+}
+.article-callout a{
+  color:var(--maroon);
+  text-decoration:underline;
+  text-underline-offset:2px;
+}
+.page-hero .article-callout{
+  color:var(--text);
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:16px;
+  line-height:1.6;
+}
+.page-hero .article-callout strong{
+  color:var(--maroon2);
+  font-size:19px;
+}
+
+/* Comparison summary tables */
+.cmp-summary{
+  margin:0 0 40px;
+}
+.cmp-summary h2{
+  margin-top:0;
+}
+.table-scroll{
+  overflow-x:auto;
+  -webkit-overflow-scrolling:touch;
+  border:1px solid var(--line);
+  background:#fbf8f3;
+}
+.table-scroll:focus-visible{
+  outline:3px solid var(--maroon);
+  outline-offset:2px;
+}
+table.cmp{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:0;
+  font-size:16px;
+  line-height:1.5;
+}
+table.cmp caption{
+  caption-side:top;
+  text-align:left;
+  padding:12px 14px 8px;
+  font-family:Georgia,"Times New Roman",serif;
+  font-weight:700;
+  font-size:17px;
+  color:var(--text);
+}
+table.cmp th,
+table.cmp td{
+  padding:12px 14px;
+  text-align:left;
+  vertical-align:top;
+  border-top:1px solid var(--line);
+  color:var(--text);
+}
+table.cmp thead th{
+  background:var(--mahogany);
+  color:#fff;
+  font-size:15px;
+  letter-spacing:.02em;
+  border-top:0;
+}
+table.cmp tbody th{
+  font-weight:700;
+  background:var(--cream2);
+}
+table.cmp tbody tr:nth-child(even) td{
+  background:#f6f1e9;
+}
+.table-hint{
+  display:none;
+}
+.cmp-note{
+  margin:10px 0 0;
+  font-size:14px;
+  color:#5b554f;
+}
+@media(max-width:700px){
+  table.cmp{
+    width:max-content;
+    min-width:100%;
+    font-size:15px;
+  }
+  table.cmp th,
+  table.cmp td{
+    min-width:11rem;
+    max-width:15rem;
+  }
+  table.cmp tr > :first-child{
+    position:sticky;
+    left:0;
+    z-index:1;
+    min-width:6.5rem;
+    max-width:7.5rem;
+    box-shadow:2px 0 0 var(--line);
+  }
+  table.cmp thead th:first-child{
+    z-index:2;
+  }
+  .table-hint{
+    display:block;
+    margin:0 0 6px;
+    font-size:13px;
+    font-weight:700;
+    color:#5b554f;
+  }
+  .article-hero h1{
+    font-size:clamp(36px,9.5vw,46px);
+  }
+  .article-body h2{
+    font-size:30px;
+  }
+}
