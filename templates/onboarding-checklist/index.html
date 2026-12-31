@@ -143,15 +143,54 @@
 <div class="wrap article-shell">
 
   <article class="article-body">
-<h2>Project setup</h2>
-<div class="checklist"><div>Final scope shared.</div><div>Milestones confirmed.</div><div>Deadline confirmed.</div><div>Communication channel agreed.</div><div>Approval owner identified.</div><div>Feedback process explained.</div></div>
-<h2>Access and files</h2>
-<div class="checklist"><div>Required accounts created.</div><div>Permissions limited to what is needed.</div><div>Brand or technical assets shared.</div><div>Relevant documentation provided.</div><div>File-storage location agreed.</div></div>
-<h2>Working expectations</h2>
-<div class="checklist"><div>Response expectations understood.</div><div>Status-update rhythm agreed.</div><div>Timezone overlap clarified if needed.</div><div>Escalation path for blockers defined.</div></div>
-<div class="article-callout"><strong>A freelancer cannot execute information they never received.</strong>Front-load the context that would otherwise emerge through preventable mistakes.</div>
-<h2>Keep ownership clear</h2>
-<p>Critical accounts, domains and business systems should remain under appropriate buyer control.</p>
+<p>Most freelance projects lose their first three days to missing logins, vague priorities, and "who approves this?" friction. Use this checklist on Day 1 so your freelancer ships instead of waiting on Slack replies.</p>
+
+<h2>1. Copy-paste Day-1 kickoff message</h2>
+<pre style="white-space:pre-wrap;background:#f4f6f9;border:1px solid #d5dee9;border-radius:8px;padding:1rem;font-size:.9rem;line-height:1.5;">Subject: Kickoff — [Project Name] (Milestone 1 due [Date])
+
+Hi [Name],
+
+Glad to have you on this. Everything you need to start Milestone 1 is below:
+
+- Final brief &amp; acceptance criteria: [Link]
+- Brand / technical assets folder: [Link]
+- Staging / workspace invite sent to: [Freelancer Email]
+- Primary communication channel: [Slack / Email / Platform Chat]
+- Decision-maker &amp; final approver: [Your Name]
+- Target check-in: [Day/Time + Timezone] for a quick progress link (no meeting needed unless blocked)
+
+Milestone 1 deliverable: [Exact deliverable + file format] by [Date].
+Please reply once you confirm access works and flag any blockers in the first 24 hours.
+
+— [Your Name]</pre>
+
+<h2>2. Least-privilege access matrix (protect your business)</h2>
+<div class="table-scroll">
+  <table class="compare-table">
+    <thead><tr><th>System</th><th>Give This</th><th>Never Give This</th></tr></thead>
+    <tbody>
+      <tr><td>Website / CMS</td><td>Dedicated staging account or Editor/Developer role</td><td>Shared owner/admin password or registrar login</td></tr>
+      <tr><td>Code repository</td><td>Collaborator access to the specific repo + feature branch</td><td>Org-wide admin rights or production deploy keys</td></tr>
+      <tr><td>Cloud / Hosting</td><td>Scoped staging environment or read-only logs</td><td>Root AWS/Vercel/cPanel billing credentials</td></tr>
+      <tr><td>Social / Ad accounts</td><td>Partner/Editor seat via Business Manager</td><td>Direct account password or 2FA recovery codes</td></tr>
+      <tr><td>Design / Docs</td><td>Project-specific Figma/Drive folder</td><td>Full company Drive root</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>3. Pre-kickoff checklist</h2>
+<div class="checklist">
+  <div>Written <a href="/templates/scope-of-work/">Scope of Work</a> and <a href="/templates/milestone-plan/">Milestone Plan</a> approved by both sides.</div>
+  <div>Single point of contact named (no conflicting feedback from three teammates).</div>
+  <div><a href="/templates/revision-policy/">Revision policy</a> confirmed: how many rounds, what counts as a bug fix vs. new scope.</div>
+  <div>Exact deliverable formats agreed (e.g., Figma source, Git PR, Google Doc, ProRes + project file).</div>
+  <div>Backup / staging snapshot taken before the freelancer touches any live site or repo.</div>
+</div>
+
+<h2>4. First-48-hours sanity check</h2>
+<p>Do not wait until the Milestone 1 deadline to discover a misunderstanding. Ask for a tiny proof-of-life artifact within 48 hours: an outline for a writer, wireframes for a designer, or a first pull request / local setup confirmation for a developer. If the freelancer goes silent or misses the 48-hour check, you caught the problem while it still costs almost nothing to fix.</p>
+
+<div class="article-callout"><strong>Rule of thumb:</strong> A freelancer cannot execute context that lives only in your head. Front-load logins, examples of what "good" looks like, and hard constraints before the clock starts.</div>
   </article>
 
   <aside class="article-sidebar">
