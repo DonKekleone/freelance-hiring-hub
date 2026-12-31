@@ -90,6 +90,46 @@
       "source": "/hire/ai-automation-specialists/",
       "destination": "/hire/ai-developers/",
       "statusCode": 301
+    },
+    {
+      "source": "/hire/machine-learning-engineers",
+      "destination": "/hire/ai-developers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/machine-learning-engineers/",
+      "destination": "/hire/ai-developers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/brand-designers",
+      "destination": "/hire/graphic-designers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/brand-designers/",
+      "destination": "/hire/graphic-designers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/motion-designers",
+      "destination": "/hire/video-editors/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/motion-designers/",
+      "destination": "/hire/video-editors/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/animators",
+      "destination": "/hire/video-editors/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/animators/",
+      "destination": "/hire/video-editors/",
+      "statusCode": 301
     }
   ]
 }
