@@ -10,6 +10,86 @@
       ],
       "destination": "https://freelancehiringhub.com/$1",
       "permanent": true
+    },
+    {
+      "source": "/hire/blog-writers",
+      "destination": "/hire/copywriters/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/blog-writers/",
+      "destination": "/hire/copywriters/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/content-writers",
+      "destination": "/hire/copywriters/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/content-writers/",
+      "destination": "/hire/copywriters/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/ghostwriters",
+      "destination": "/hire/copywriters/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/ghostwriters/",
+      "destination": "/hire/copywriters/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/front-end-developers",
+      "destination": "/hire/web-developers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/front-end-developers/",
+      "destination": "/hire/web-developers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/back-end-developers",
+      "destination": "/hire/web-developers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/back-end-developers/",
+      "destination": "/hire/web-developers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/full-stack-developers",
+      "destination": "/hire/web-developers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/full-stack-developers/",
+      "destination": "/hire/web-developers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/short-form-video-editors",
+      "destination": "/hire/video-editors/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/short-form-video-editors/",
+      "destination": "/hire/video-editors/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/ai-automation-specialists",
+      "destination": "/hire/ai-developers/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hire/ai-automation-specialists/",
+      "destination": "/hire/ai-developers/",
+      "statusCode": 301
     }
   ]
 }
