@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
-<title>Hire Freelance Data Analysts | Freelance Hiring Hub</title>
+<title>How to Hire a Freelance Data Analyst: Read-Only Access, Reproducibility &amp; Vetting</title>
 <meta name="description" content="Data analysis is more useful when the business question, available data and expected output are defined before the work begins.">
 <link rel="canonical" href="https://freelancehiringhub.com/hire/data-analysts/">
 
-<meta property="og:title" content="Hire Freelance Data Analysts">
+<meta property="og:title" content="How to Hire a Freelance Data Analyst: Read-Only Access, Reproducibility &amp; Vetting">
 <meta property="og:description" content="Data analysis is more useful when the business question, available data and expected output are defined before the work begins.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://freelancehiringhub.com/hire/data-analysts/">
@@ -62,7 +62,7 @@
 <meta property="og:image:height" content="630">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Hire Freelance Data Analysts">
+<meta name="twitter:title" content="How to Hire a Freelance Data Analyst: Read-Only Access, Reproducibility &amp; Vetting">
 <meta name="twitter:description" content="Data analysis is more useful when the business question, available data and expected output are defined before the work begins.">
 <meta name="twitter:image" content="https://freelancehiringhub.com/assets/images/freelance-hiring-hub-og-default.jpg">
 <script>
@@ -136,24 +136,41 @@
 <section class="article-hero">
   <div class="wrap article-hero-inner">
     <div class="article-kicker">Hire Freelancers</div>
-    <h1>Hire a data analyst around the decision the analysis needs to support.</h1>
-    <p class="article-deck">Data analysis is more useful when the business question, available data and expected output are defined before the work begins.</p>
+    <h1>Hire a data analyst around reproducible queries, clear metric definitions, and read-only access.</h1>
+    <p class="article-deck">A dashboard nobody trusts is worse than no dashboard at all. Vet for SQL/spreadsheet rigor, metric clarity, and clean documentation before sharing production data.</p>
   </div>
 </section>
 
 <div class="wrap article-shell">
 
   <article class="article-body">
-<h2>Start with the business question</h2>
-<p>A vague request to analyze the data can produce technically correct work that does not help anyone decide what to do.</p>
-<h2>Define the data environment</h2>
-<div class="checklist"><div>Data sources.</div><div>File formats.</div><div>Database access.</div><div>Data quality.</div><div>Required cleaning.</div><div>Metrics.</div><div>Visualization needs.</div><div>Reporting cadence.</div></div>
-<h2>Ask how assumptions will be handled</h2>
-<p>Analysts should surface missing data, inconsistencies and methodological limitations rather than hiding them.</p>
-<div class="article-callout"><strong>Analysis is useful when it changes understanding or action.</strong>A dashboard full of numbers is not automatically insight.</div>
-<h2>Protect access</h2>
-<p>Grant only the data permissions needed for the assignment and clarify handling of sensitive information.</p>
-  </article>
+<p>Data projects fail when two people define "active user" or "net revenue" differently and nobody writes down the SQL or transformation steps behind the chart. Hire an analyst who documents assumptions and leaves behind repeatable code, not one-off manual CSV exports.</p>
+
+<h2>1. Brief essentials for data analysis</h2>
+<div class="checklist">
+  <div><strong>Decisions the data must answer:</strong> List the 3–5 concrete business questions (e.g., cohort retention by acquisition channel, SKU margin after shipping) rather than asking for "insights."</div>
+  <div><strong>Data sources &amp; stack:</strong> Name where the data lives (Postgres, BigQuery, Snowflake, Stripe, GA4, Shopify, Excel) and where outputs should live (Looker Studio, Metabase, Power BI, Tableau, Python notebook).</div>
+  <div><strong>Access &amp; privacy boundaries:</strong> Provide read-only database replicas or anonymized exports first — never production write credentials or unnecessary customer PII.</div>
+  <div><strong>Reproducibility rule:</strong> Require all SQL queries, dbt models, or Python scripts to live in your shared Git repo or workspace, not on the freelancer's laptop.</div>
+</div>
+
+<h2>2. Vetting test &amp; red flags</h2>
+<p><strong>Paid test task:</strong> Give them an anonymized sample CSV or read-only staging slice and pay for a <strong>2–3 hour exploratory slice</strong>: ask them to answer two specific questions, flag data-quality anomalies (duplicates, nulls, timezone mismatches), and deliver the exact SQL/script used.</p>
+<p><strong>Walk-away red flags:</strong> Presenting polished charts without reconciling totals against your source-of-truth ledger; never asking about timezone or refund edge cases; or delivering static screenshots with no underlying query.</p>
+
+<h2>3. Milestone structure &amp; handoff files</h2>
+<div class="table-scroll">
+  <table class="compare-table">
+    <thead><tr><th>Milestone</th><th>Deliverable to inspect</th><th>Acceptance check</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">M1: Data Audit &amp; Metric Dictionary</th><td>Written definitions for every KPI + list of source-table quirks</td><td>Key totals reconcile within 0.5% of billing/accounting source of truth</td></tr>
+      <tr><th scope="row">M2: Draft Model / Dashboard</th><td>Live dashboard or reproducible notebook with documented queries</td><td>Stakeholders can filter by date/segment and trace how numbers are computed</td></tr>
+      <tr><th scope="row">M3: QA, Documentation &amp; Access Close</th><td>Committed SQL/scripts + plain-English refresh guide</td><td>Read-only credentials rotated or revoked at project completion</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>See our <a href="/hire/ai-developers/">AI Developer Hiring Guide</a> if you need predictive modeling or automation, and review <a href="/templates/vetting-checklist/">our Vetting Checklist</a>.</p>
+</article>
 
   <aside class="article-sidebar">
     <div class="sidebar-box">
@@ -171,7 +188,7 @@
   <div class="wrap">
     <h2>Next questions</h2>
     <div class="related-grid">
-<a class="related-card" href="/hire/machine-learning-engineers/">
+<a class="related-card" href="/hire/ai-developers/">
   <small>Hire</small>
   <h3>Machine Learning Engineers</h3>
 </a>
